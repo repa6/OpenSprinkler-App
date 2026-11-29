@@ -170,7 +170,7 @@ OSApp.Utils.LITERS_PER_GALLON = 3.78541;
 // Keep calibration and log calculations in liters; convert only for display.
 OSApp.Utils.formatFlowVolume = function( liters ) {
 	var metric = OSApp.currentDevice.isMetric;
-	return ( metric ? liters : liters / OSApp.Utils.LITERS_PER_GALLON ).toFixed( 2 ) + ( metric ? " L" : " gal" );
+	return ( metric ? liters : liters / OSApp.Utils.LITERS_PER_GALLON ).toFixed( 2 ) + ( metric ? " mL" : " gal" );
 };
 
 OSApp.Utils.formatFlowRate = function( litersPerMinute ) {

@@ -195,6 +195,8 @@ cacheFiles = cacheFiles.concat([
 	  "/img/check-black.png",
 	  "/img/favicon.ico",
 	  "/img/logo.png",
+	  "/img/final_logo.png",
+	  "/img/HydroHerp.png",
 	  "/img/master.png",
   "/img/norain.png",
   "/img/placeholder.png",

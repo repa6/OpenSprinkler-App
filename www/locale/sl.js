@@ -158,7 +158,7 @@
 		"Current": "Tok",
 		"Current Sensor Value": "Trenutna vrednost senzorja",
 		"Current Value": "Trenutna vrednost",
-		"Current Weather": "Trenutno vreme",
+		"Current Weather": "",
 		"Custom Adjustment": "Prilagoditev po meri",
 		"Cycle and Soak": "Cikli s premori za vpijanje",
 		"Cycle and Soak reported an error. Some stations may water without cycling. If this persists after restarting the controller, reset the cycle and soak settings.": "Pri ciklih s premori za vpijanje je prišlo do napake. Nekatere postaje lahko namakajo brez ciklov. Če težava ostane po ponovnem zagonu nadzorne naprave, ponastavite nastavitve ciklov s premori za vpijanje.",

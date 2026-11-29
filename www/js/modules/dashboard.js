@@ -41,6 +41,7 @@ OSApp.Dashboard.displayPage = function() {
 					'<div id="os-stations-list" class="card-group center"></div>' +
 					'<div id="os-sensor-show" class="card-group center"></div>' +
 					'<div id="os-sensors-home" class="card-group"></div>' +
+				'<div id="HydroHerp" class="card-group center"></div>' +
 				'</div>' +
 			'</div>' +
 		'</div>';

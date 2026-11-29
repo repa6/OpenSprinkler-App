@@ -38,10 +38,16 @@ describe("Compiled translation dictionaries", function() {
 		assert.equal(OSApp.Language._("Network"), "Network");
 		assert.isTrue(OSApp.Language.setLang.calledOnce);
 	});
-	it("uses English without requesting any dictionary", function() {
-		var request = sandbox.stub($, "getJSON");
+	// English loads its local override dictionary (e.g. Rain Delay -> Mist Delay); other keys stay English.
+	it("loads the English override dictionary", async function() {
+		var store = await fetch("/base/www/locale/en.js").then(function(response) { return response.json(); });
+		var request = sandbox.stub($, "getJSON").callsFake(function(url, callback) {
+			callback(store);
+			return $.Deferred().resolve(store).promise();
+		});
 		OSApp.Language.updateLang("en");
-		assert.isFalse(request.called);
+		assert.isTrue(request.calledOnceWithExactly("/base/www/locale/en.js", sinon.match.func));
+		assert.equal(OSApp.Language._("Rain Delay"), "Mist Delay");
 		assert.equal(OSApp.Language._("Network"), "Network");
 	});
 });

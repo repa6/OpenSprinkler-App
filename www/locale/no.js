@@ -158,7 +158,7 @@
 		"Current": "Strøm",
 		"Current Sensor Value": "Gjeldende sensorverdi",
 		"Current Value": "Gjeldende verdi",
-		"Current Weather": "Gjeldende vær",
+		"Current Weather": "",
 		"Custom Adjustment": "Egendefinert justering",
 		"Cycle and Soak": "Syklus og infiltrasjon",
 		"Cycle and Soak reported an error. Some stations may water without cycling. If this persists after restarting the controller, reset the cycle and soak settings.": "Syklus og infiltrasjon rapporterte en feil. Noen stasjoner kan vanne uten sykluser. Hvis problemet fortsetter etter omstart av kontrolleren, tilbakestill innstillingene for Syklus og infiltrasjon.",

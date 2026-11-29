@@ -110,7 +110,7 @@
 		},
 		"Activate Relay": {
 			"references": [
-				"www/js/modules/dashboard.js:783"
+				"www/js/modules/dashboard.js:784"
 			],
 			"notes": []
 		},
@@ -122,16 +122,16 @@
 		},
 		"Active State": {
 			"references": [
-				"www/js/modules/dashboard.js:394"
+				"www/js/modules/dashboard.js:395"
 			],
 			"notes": []
 		},
 		"Active via Bundle Station": {
 			"references": [
-				"www/js/modules/dashboard.js:139",
-				"www/js/modules/dashboard.js:1439",
-				"www/js/modules/dashboard.js:159",
-				"www/js/modules/dashboard.js:225"
+				"www/js/modules/dashboard.js:140",
+				"www/js/modules/dashboard.js:1440",
+				"www/js/modules/dashboard.js:160",
+				"www/js/modules/dashboard.js:226"
 			],
 			"notes": []
 		},
@@ -143,7 +143,7 @@
 		},
 		"Add": {
 			"references": [
-				"www/js/modules/dashboard.js:717",
+				"www/js/modules/dashboard.js:718",
 				"www/js/modules/programs.js:234",
 				"www/js/modules/sensors.js:2282",
 				"www/js/modules/sites.js:368"
@@ -557,7 +557,7 @@
 				"www/js/modules/sensors.js:3238",
 				"www/js/modules/sites.js:359",
 				"www/js/modules/ui-dom.js:492",
-				"www/js/modules/weather.js:806"
+				"www/js/modules/weather.js:816"
 			],
 			"notes": []
 		},
@@ -581,15 +581,15 @@
 		},
 		"Basic": {
 			"references": [
-				"www/js/modules/dashboard.js:682"
+				"www/js/modules/dashboard.js:683"
 			],
 			"notes": []
 		},
 		"Basic Settings": {
 			"references": [
-				"www/js/modules/dashboard.js:1415",
 				"www/js/modules/dashboard.js:1416",
-				"www/js/modules/dashboard.js:179",
+				"www/js/modules/dashboard.js:1417",
+				"www/js/modules/dashboard.js:180",
 				"www/js/modules/programs.js:2427"
 			],
 			"notes": []
@@ -640,14 +640,14 @@
 		},
 		"Bundle Member": {
 			"references": [
-				"www/js/modules/dashboard.js:147",
+				"www/js/modules/dashboard.js:148",
 				"www/js/modules/options.js:2001"
 			],
 			"notes": []
 		},
 		"Bundle Station": {
 			"references": [
-				"www/js/modules/dashboard.js:742",
+				"www/js/modules/dashboard.js:743",
 				"www/js/modules/options.js:2000",
 				"www/js/modules/stations.js:184",
 				"www/js/modules/status.js:173"
@@ -656,31 +656,31 @@
 		},
 		"Bundle Station configuration was rejected. Station settings have been refreshed.": {
 			"references": [
-				"www/js/modules/dashboard.js:1138"
+				"www/js/modules/dashboard.js:1139"
 			],
 			"notes": []
 		},
 		"Bundle Station members changed. Review the selection and try again.": {
 			"references": [
-				"www/js/modules/dashboard.js:504"
+				"www/js/modules/dashboard.js:505"
 			],
 			"notes": []
 		},
 		"Bundle member of": {
 			"references": [
-				"www/js/modules/dashboard.js:76"
+				"www/js/modules/dashboard.js:77"
 			],
 			"notes": []
 		},
 		"California Restriction": {
 			"references": [
-				"www/js/modules/weather.js:1087"
+				"www/js/modules/weather.js:1097"
 			],
 			"notes": []
 		},
 		"Cancel": {
 			"references": [
-				"www/js/modules/dashboard.js:570",
+				"www/js/modules/dashboard.js:571",
 				"www/js/modules/network.js:171",
 				"www/js/modules/programs.js:3612"
 			],
@@ -688,8 +688,8 @@
 		},
 		"Change": {
 			"references": [
-				"www/js/modules/dashboard.js:717",
-				"www/js/modules/dashboard.js:929"
+				"www/js/modules/dashboard.js:718",
+				"www/js/modules/dashboard.js:930"
 			],
 			"notes": []
 		},
@@ -723,7 +723,7 @@
 		},
 		"Change Rain Delay": {
 			"references": [
-				"www/js/modules/weather.js:951"
+				"www/js/modules/weather.js:961"
 			],
 			"notes": []
 		},
@@ -735,13 +735,13 @@
 		},
 		"Changing group designation is prohibited while station is running": {
 			"references": [
-				"www/js/modules/dashboard.js:706"
+				"www/js/modules/dashboard.js:707"
 			],
 			"notes": []
 		},
 		"Characters remaining": {
 			"references": [
-				"www/js/modules/dashboard.js:415"
+				"www/js/modules/dashboard.js:416"
 			],
 			"notes": []
 		},
@@ -937,7 +937,7 @@
 		},
 		"Continue": {
 			"references": [
-				"www/js/modules/dashboard.js:571",
+				"www/js/modules/dashboard.js:572",
 				"www/js/modules/sites.js:1132"
 			],
 			"notes": []
@@ -1000,12 +1000,6 @@
 			],
 			"notes": []
 		},
-		"Current Weather": {
-			"references": [
-				"www/js/modules/weather.js:774"
-			],
-			"notes": []
-		},
 		"Custom Adjustment": {
 			"references": [
 				"www/js/modules/programs.js:551"
@@ -1020,13 +1014,13 @@
 		},
 		"Cycle and Soak reported an error. Some stations may water without cycling. If this persists after restarting the controller, reset the cycle and soak settings.": {
 			"references": [
-				"www/js/modules/dashboard.js:1330"
+				"www/js/modules/dashboard.js:1331"
 			],
 			"notes": []
 		},
 		"Cycle and soak times must be between 1 and 240 minutes.": {
 			"references": [
-				"www/js/modules/dashboard.js:461"
+				"www/js/modules/dashboard.js:462"
 			],
 			"notes": []
 		},
@@ -1234,7 +1228,7 @@
 		"Disable": {
 			"references": [
 				"www/index.html:106",
-				"www/js/modules/dashboard.js:819",
+				"www/js/modules/dashboard.js:820",
 				"www/js/modules/ui-dom.js:616",
 				"www/js/modules/ui-dom.js:731"
 			],
@@ -1292,7 +1286,7 @@
 		},
 		"Do you want to delete the current image?": {
 			"references": [
-				"www/js/modules/dashboard.js:1671"
+				"www/js/modules/dashboard.js:1672"
 			],
 			"notes": []
 		},
@@ -1324,7 +1318,7 @@
 		},
 		"Do you want to stop the selected station?": {
 			"references": [
-				"www/js/modules/dashboard.js:1609"
+				"www/js/modules/dashboard.js:1610"
 			],
 			"notes": []
 		},
@@ -1342,7 +1336,7 @@
 		},
 		"Do you want to unschedule the selected station?": {
 			"references": [
-				"www/js/modules/dashboard.js:1612"
+				"www/js/modules/dashboard.js:1613"
 			],
 			"notes": []
 		},
@@ -1399,7 +1393,7 @@
 			"references": [
 				"www/js/modules/ui-dom.js:1467",
 				"www/js/modules/ui-dom.js:1544",
-				"www/js/modules/weather.js:953"
+				"www/js/modules/weather.js:963"
 			],
 			"notes": []
 		},
@@ -1535,7 +1529,7 @@
 		},
 		"Enable manual rain delay by entering a value into the input below. To turn off a currently enabled rain delay use a value of 0.": {
 			"references": [
-				"www/js/modules/weather.js:960"
+				"www/js/modules/weather.js:970"
 			],
 			"notes": []
 		},
@@ -1586,13 +1580,13 @@
 		},
 		"Enter a duration to manually run ": {
 			"references": [
-				"www/js/modules/dashboard.js:1619"
+				"www/js/modules/dashboard.js:1620"
 			],
 			"notes": []
 		},
 		"Error": {
 			"references": [
-				"www/js/modules/weather.js:1056"
+				"www/js/modules/weather.js:1066"
 			],
 			"notes": []
 		},
@@ -1793,7 +1787,7 @@
 		},
 		"Filter stations": {
 			"references": [
-				"www/js/modules/dashboard.js:284"
+				"www/js/modules/dashboard.js:285"
 			],
 			"notes": []
 		},
@@ -1875,14 +1869,14 @@
 		},
 		"Forecast": {
 			"references": [
-				"www/js/modules/weather.js:803"
+				"www/js/modules/weather.js:813"
 			],
 			"notes": []
 		},
 		"Forecasted Rain": {
 			"references": [
-				"www/js/modules/weather.js:856",
-				"www/js/modules/weather.js:875"
+				"www/js/modules/weather.js:866",
+				"www/js/modules/weather.js:885"
 			],
 			"notes": []
 		},
@@ -1896,7 +1890,7 @@
 			"references": [
 				"www/js/modules/dates.js:171",
 				"www/js/modules/dates.js:238",
-				"www/js/modules/weather.js:848"
+				"www/js/modules/weather.js:858"
 			],
 			"notes": []
 		},
@@ -1916,14 +1910,14 @@
 		},
 		"GPIO": {
 			"references": [
-				"www/js/modules/dashboard.js:736",
+				"www/js/modules/dashboard.js:737",
 				"www/js/modules/stations.js:176"
 			],
 			"notes": []
 		},
 		"GPIO Pin": {
 			"references": [
-				"www/js/modules/dashboard.js:380"
+				"www/js/modules/dashboard.js:381"
 			],
 			"notes": []
 		},
@@ -1965,13 +1959,13 @@
 		},
 		"HIGH": {
 			"references": [
-				"www/js/modules/dashboard.js:396"
+				"www/js/modules/dashboard.js:397"
 			],
 			"notes": []
 		},
 		"HTTP": {
 			"references": [
-				"www/js/modules/dashboard.js:737",
+				"www/js/modules/dashboard.js:738",
 				"www/js/modules/stations.js:178"
 			],
 			"notes": []
@@ -1984,7 +1978,7 @@
 		},
 		"HTTPS": {
 			"references": [
-				"www/js/modules/dashboard.js:738",
+				"www/js/modules/dashboard.js:739",
 				"www/js/modules/stations.js:180"
 			],
 			"notes": []
@@ -2021,7 +2015,7 @@
 		},
 		"High": {
 			"references": [
-				"www/js/modules/weather.js:871"
+				"www/js/modules/weather.js:881"
 			],
 			"notes": []
 		},
@@ -2107,38 +2101,38 @@
 		},
 		"Ignore Rain": {
 			"references": [
-				"www/js/modules/dashboard.js:789"
+				"www/js/modules/dashboard.js:790"
 			],
 			"notes": []
 		},
 		"Ignore Sensor 1": {
 			"references": [
-				"www/js/modules/dashboard.js:795"
+				"www/js/modules/dashboard.js:796"
 			],
 			"notes": []
 		},
 		"Ignore Sensor 2": {
 			"references": [
-				"www/js/modules/dashboard.js:801"
+				"www/js/modules/dashboard.js:802"
 			],
 			"notes": []
 		},
 		"Ignore Sensor 3": {
 			"references": [
-				"www/js/modules/dashboard.js:807"
+				"www/js/modules/dashboard.js:808"
 			],
 			"notes": []
 		},
 		"Ignore Sensor 4": {
 			"references": [
-				"www/js/modules/dashboard.js:813"
+				"www/js/modules/dashboard.js:814"
 			],
 			"notes": []
 		},
 		"Image": {
 			"references": [
-				"www/js/modules/dashboard.js:717",
-				"www/js/modules/dashboard.js:929"
+				"www/js/modules/dashboard.js:718",
+				"www/js/modules/dashboard.js:930"
 			],
 			"notes": []
 		},
@@ -2305,7 +2299,7 @@
 		},
 		"LOW": {
 			"references": [
-				"www/js/modules/dashboard.js:397"
+				"www/js/modules/dashboard.js:398"
 			],
 			"notes": []
 		},
@@ -2411,7 +2405,7 @@
 		"Localization": {
 			"references": [
 				"www/index.html:101",
-				"www/js/modules/language.js:139"
+				"www/js/modules/language.js:134"
 			],
 			"notes": []
 		},
@@ -2449,7 +2443,7 @@
 		},
 		"Low": {
 			"references": [
-				"www/js/modules/weather.js:870"
+				"www/js/modules/weather.js:880"
 			],
 			"notes": []
 		},
@@ -2544,9 +2538,9 @@
 		},
 		"Master Station": {
 			"references": [
-				"www/js/modules/dashboard.js:1399",
 				"www/js/modules/dashboard.js:1400",
-				"www/js/modules/dashboard.js:179",
+				"www/js/modules/dashboard.js:1401",
+				"www/js/modules/dashboard.js:180",
 				"www/js/modules/options.js:2243"
 			],
 			"notes": []
@@ -2671,7 +2665,7 @@
 		},
 		"Minimum runtime": {
 			"references": [
-				"www/js/modules/dashboard.js:311"
+				"www/js/modules/dashboard.js:312"
 			],
 			"notes": []
 		},
@@ -2692,7 +2686,7 @@
 			"references": [
 				"www/js/modules/dates.js:170",
 				"www/js/modules/dates.js:238",
-				"www/js/modules/weather.js:848"
+				"www/js/modules/weather.js:858"
 			],
 			"notes": []
 		},
@@ -2859,7 +2853,7 @@
 				"www/js/modules/programs.js:2255",
 				"www/js/modules/programs.js:2578",
 				"www/js/modules/sensors.js:689",
-				"www/js/modules/weather.js:1083"
+				"www/js/modules/weather.js:1093"
 			],
 			"notes": []
 		},
@@ -2891,7 +2885,7 @@
 		},
 		"Note: There is a limit on the number of character used to configure this station type.": {
 			"references": [
-				"www/js/modules/dashboard.js:414"
+				"www/js/modules/dashboard.js:415"
 			],
 			"notes": []
 		},
@@ -2929,7 +2923,7 @@
 		},
 		"Now": {
 			"references": [
-				"www/js/modules/weather.js:851"
+				"www/js/modules/weather.js:861"
 			],
 			"notes": []
 		},
@@ -2953,7 +2947,7 @@
 		},
 		"OK": {
 			"references": [
-				"www/js/modules/dashboard.js:124"
+				"www/js/modules/dashboard.js:125"
 			],
 			"notes": []
 		},
@@ -2986,13 +2980,13 @@
 		},
 		"Off Command": {
 			"references": [
-				"www/js/modules/dashboard.js:411"
+				"www/js/modules/dashboard.js:412"
 			],
 			"notes": []
 		},
 		"Offline": {
 			"references": [
-				"www/js/modules/weather.js:1054"
+				"www/js/modules/weather.js:1064"
 			],
 			"notes": []
 		},
@@ -3010,7 +3004,7 @@
 		},
 		"On Command": {
 			"references": [
-				"www/js/modules/dashboard.js:409"
+				"www/js/modules/dashboard.js:410"
 			],
 			"notes": []
 		},
@@ -3028,7 +3022,7 @@
 		},
 		"Online": {
 			"references": [
-				"www/js/modules/weather.js:1058"
+				"www/js/modules/weather.js:1068"
 			],
 			"notes": []
 		},
@@ -3109,7 +3103,7 @@
 		},
 		"Options": {
 			"references": [
-				"www/js/modules/dashboard.js:683",
+				"www/js/modules/dashboard.js:684",
 				"www/js/modules/logs.js:40",
 				"www/js/modules/programs.js:259",
 				"www/js/modules/sensors.js:1782"
@@ -3130,7 +3124,7 @@
 		},
 		"Output": {
 			"references": [
-				"www/js/modules/dashboard.js:684"
+				"www/js/modules/dashboard.js:685"
 			],
 			"notes": []
 		},
@@ -3180,7 +3174,7 @@
 		},
 		"Password on remote controller does not match the password on this OSApp.currentSession.controller.": {
 			"references": [
-				"www/js/modules/dashboard.js:556"
+				"www/js/modules/dashboard.js:557"
 			],
 			"notes": []
 		},
@@ -3320,55 +3314,55 @@
 		},
 		"Powered by AccuWeather": {
 			"references": [
-				"www/js/modules/weather.js:915"
+				"www/js/modules/weather.js:925"
 			],
 			"notes": []
 		},
 		"Powered by Apple": {
 			"references": [
-				"www/js/modules/weather.js:889"
+				"www/js/modules/weather.js:899"
 			],
 			"notes": []
 		},
 		"Powered by Bright Sky+DWD": {
 			"references": [
-				"www/js/modules/weather.js:899"
+				"www/js/modules/weather.js:909"
 			],
 			"notes": []
 		},
 		"Powered by Dark Sky": {
 			"references": [
-				"www/js/modules/weather.js:893"
+				"www/js/modules/weather.js:903"
 			],
 			"notes": []
 		},
 		"Powered by Open Meteo": {
 			"references": [
-				"www/js/modules/weather.js:903"
+				"www/js/modules/weather.js:913"
 			],
 			"notes": []
 		},
 		"Powered by OpenWeather": {
 			"references": [
-				"www/js/modules/weather.js:896"
+				"www/js/modules/weather.js:906"
 			],
 			"notes": []
 		},
 		"Powered by PirateWeather": {
 			"references": [
-				"www/js/modules/weather.js:911"
+				"www/js/modules/weather.js:921"
 			],
 			"notes": []
 		},
 		"Powered by Weather Underground": {
 			"references": [
-				"www/js/modules/weather.js:907"
+				"www/js/modules/weather.js:917"
 			],
 			"notes": []
 		},
 		"Powered by your Local PWS": {
 			"references": [
-				"www/js/modules/weather.js:918"
+				"www/js/modules/weather.js:928"
 			],
 			"notes": []
 		},
@@ -3515,14 +3509,14 @@
 		},
 		"RF": {
 			"references": [
-				"www/js/modules/dashboard.js:730",
+				"www/js/modules/dashboard.js:731",
 				"www/js/modules/stations.js:172"
 			],
 			"notes": []
 		},
 		"RF Code": {
 			"references": [
-				"www/js/modules/dashboard.js:333"
+				"www/js/modules/dashboard.js:334"
 			],
 			"notes": []
 		},
@@ -3572,7 +3566,7 @@
 		},
 		"Rain delay has been successfully set": {
 			"references": [
-				"www/js/modules/weather.js:1113"
+				"www/js/modules/weather.js:1123"
 			],
 			"notes": []
 		},
@@ -3617,7 +3611,7 @@
 			"references": [
 				"www/js/modules/logs.js:644",
 				"www/js/modules/sensors.js:3244",
-				"www/js/modules/weather.js:812"
+				"www/js/modules/weather.js:822"
 			],
 			"notes": []
 		},
@@ -3647,7 +3641,7 @@
 		},
 		"Remote Address": {
 			"references": [
-				"www/js/modules/dashboard.js:340"
+				"www/js/modules/dashboard.js:341"
 			],
 			"notes": []
 		},
@@ -3659,33 +3653,33 @@
 		},
 		"Remote OTC Token": {
 			"references": [
-				"www/js/modules/dashboard.js:350"
+				"www/js/modules/dashboard.js:351"
 			],
 			"notes": []
 		},
 		"Remote Port": {
 			"references": [
-				"www/js/modules/dashboard.js:342"
+				"www/js/modules/dashboard.js:343"
 			],
 			"notes": []
 		},
 		"Remote Station": {
 			"references": [
-				"www/js/modules/dashboard.js:344",
-				"www/js/modules/dashboard.js:352"
+				"www/js/modules/dashboard.js:345",
+				"www/js/modules/dashboard.js:353"
 			],
 			"notes": []
 		},
 		"Remote Station (IP)": {
 			"references": [
-				"www/js/modules/dashboard.js:731",
+				"www/js/modules/dashboard.js:732",
 				"www/js/modules/stations.js:174"
 			],
 			"notes": []
 		},
 		"Remote Station (OTC)": {
 			"references": [
-				"www/js/modules/dashboard.js:739",
+				"www/js/modules/dashboard.js:740",
 				"www/js/modules/stations.js:182"
 			],
 			"notes": []
@@ -3698,19 +3692,19 @@
 		},
 		"Remote controller is not configured as an extender. Would you like to do this now?": {
 			"references": [
-				"www/js/modules/dashboard.js:560"
+				"www/js/modules/dashboard.js:561"
 			],
 			"notes": []
 		},
 		"Remove this station from its Bundle Station before changing its type.": {
 			"references": [
-				"www/js/modules/dashboard.js:471"
+				"www/js/modules/dashboard.js:472"
 			],
 			"notes": []
 		},
 		"Remove unavailable members before saving.": {
 			"references": [
-				"www/js/modules/dashboard.js:308"
+				"www/js/modules/dashboard.js:309"
 			],
 			"notes": []
 		},
@@ -3750,7 +3744,7 @@
 		},
 		"Requests declined because the queue was full": {
 			"references": [
-				"www/js/modules/dashboard.js:1340"
+				"www/js/modules/dashboard.js:1341"
 			],
 			"notes": []
 		},
@@ -3794,13 +3788,13 @@
 		},
 		"Reset cycle and soak settings": {
 			"references": [
-				"www/js/modules/dashboard.js:1331"
+				"www/js/modules/dashboard.js:1332"
 			],
 			"notes": []
 		},
 		"Reset cycle and soak settings for all stations?": {
 			"references": [
-				"www/js/modules/dashboard.js:1332"
+				"www/js/modules/dashboard.js:1333"
 			],
 			"notes": []
 		},
@@ -3917,14 +3911,14 @@
 		},
 		"Running": {
 			"references": [
-				"www/js/modules/dashboard.js:1448",
-				"www/js/modules/dashboard.js:229"
+				"www/js/modules/dashboard.js:1449",
+				"www/js/modules/dashboard.js:230"
 			],
 			"notes": []
 		},
 		"Running Bundle Station": {
 			"references": [
-				"www/js/modules/dashboard.js:136"
+				"www/js/modules/dashboard.js:137"
 			],
 			"notes": []
 		},
@@ -3956,7 +3950,7 @@
 			"references": [
 				"www/js/modules/dates.js:171",
 				"www/js/modules/dates.js:238",
-				"www/js/modules/weather.js:848"
+				"www/js/modules/weather.js:858"
 			],
 			"notes": []
 		},
@@ -4028,8 +4022,8 @@
 		},
 		"Scheduled": {
 			"references": [
-				"www/js/modules/dashboard.js:1448",
-				"www/js/modules/dashboard.js:229"
+				"www/js/modules/dashboard.js:1449",
+				"www/js/modules/dashboard.js:230"
 			],
 			"notes": []
 		},
@@ -4104,7 +4098,7 @@
 		},
 		"Select the station type using the dropdown selector above and configure the station properties.": {
 			"references": [
-				"www/js/modules/dashboard.js:326"
+				"www/js/modules/dashboard.js:327"
 			],
 			"notes": []
 		},
@@ -4117,7 +4111,7 @@
 		},
 		"Selected": {
 			"references": [
-				"www/js/modules/dashboard.js:310"
+				"www/js/modules/dashboard.js:311"
 			],
 			"notes": []
 		},
@@ -4259,7 +4253,7 @@
 		},
 		"Sequential": {
 			"references": [
-				"www/js/modules/dashboard.js:698",
+				"www/js/modules/dashboard.js:699",
 				"www/js/modules/options.js:834"
 			],
 			"notes": []
@@ -4267,7 +4261,7 @@
 		"Sequential Group": {
 			"references": [
 				"www/js/modules/cards.js:37",
-				"www/js/modules/dashboard.js:704"
+				"www/js/modules/dashboard.js:705"
 			],
 			"notes": []
 		},
@@ -4279,13 +4273,13 @@
 		},
 		"Server Name": {
 			"references": [
-				"www/js/modules/dashboard.js:405"
+				"www/js/modules/dashboard.js:406"
 			],
 			"notes": []
 		},
 		"Server Port": {
 			"references": [
-				"www/js/modules/dashboard.js:407"
+				"www/js/modules/dashboard.js:408"
 			],
 			"notes": []
 		},
@@ -4490,7 +4484,7 @@
 		},
 		"Standard": {
 			"references": [
-				"www/js/modules/dashboard.js:729"
+				"www/js/modules/dashboard.js:730"
 			],
 			"notes": []
 		},
@@ -4563,13 +4557,13 @@
 		},
 		"Station Name": {
 			"references": [
-				"www/js/modules/dashboard.js:687"
+				"www/js/modules/dashboard.js:688"
 			],
 			"notes": []
 		},
 		"Station Notes": {
 			"references": [
-				"www/js/modules/dashboard.js:711"
+				"www/js/modules/dashboard.js:712"
 			],
 			"notes": []
 		},
@@ -4587,19 +4581,19 @@
 		},
 		"Station Type": {
 			"references": [
-				"www/js/modules/dashboard.js:727"
+				"www/js/modules/dashboard.js:728"
 			],
 			"notes": []
 		},
 		"Station has been queued": {
 			"references": [
-				"www/js/modules/dashboard.js:1631"
+				"www/js/modules/dashboard.js:1632"
 			],
 			"notes": []
 		},
 		"Station has been stopped": {
 			"references": [
-				"www/js/modules/dashboard.js:1660"
+				"www/js/modules/dashboard.js:1661"
 			],
 			"notes": []
 		},
@@ -4623,7 +4617,7 @@
 		},
 		"Stations have been updated": {
 			"references": [
-				"www/js/modules/dashboard.js:1124",
+				"www/js/modules/dashboard.js:1125",
 				"www/js/modules/options.js:148"
 			],
 			"notes": []
@@ -4666,7 +4660,7 @@
 			"references": [
 				"www/js/modules/analog.js:228",
 				"www/js/modules/analog.js:404",
-				"www/js/modules/dashboard.js:827",
+				"www/js/modules/dashboard.js:828",
 				"www/js/modules/network.js:375",
 				"www/js/modules/network.js:686",
 				"www/js/modules/network.js:747",
@@ -4714,7 +4708,7 @@
 			"references": [
 				"www/js/modules/dates.js:170",
 				"www/js/modules/dates.js:238",
-				"www/js/modules/weather.js:848"
+				"www/js/modules/weather.js:858"
 			],
 			"notes": []
 		},
@@ -4729,8 +4723,9 @@
 		"Sunrise": {
 			"references": [
 				"www/js/modules/programs.js:2119",
-				"www/js/modules/weather.js:854",
-				"www/js/modules/weather.js:872"
+				"www/js/modules/weather.js:770",
+				"www/js/modules/weather.js:864",
+				"www/js/modules/weather.js:882"
 			],
 			"notes": []
 		},
@@ -4744,8 +4739,9 @@
 		"Sunset": {
 			"references": [
 				"www/js/modules/programs.js:2122",
-				"www/js/modules/weather.js:855",
-				"www/js/modules/weather.js:873"
+				"www/js/modules/weather.js:771",
+				"www/js/modules/weather.js:865",
+				"www/js/modules/weather.js:883"
 			],
 			"notes": []
 		},
@@ -5066,19 +5062,19 @@
 		},
 		"This station is a bundle member of": {
 			"references": [
-				"www/js/modules/dashboard.js:144"
+				"www/js/modules/dashboard.js:145"
 			],
 			"notes": []
 		},
 		"This station is active through a running Bundle Station.": {
 			"references": [
-				"www/js/modules/dashboard.js:137"
+				"www/js/modules/dashboard.js:138"
 			],
 			"notes": []
 		},
 		"This station is no longer part of a Bundle Station.": {
 			"references": [
-				"www/js/modules/dashboard.js:145"
+				"www/js/modules/dashboard.js:146"
 			],
 			"notes": []
 		},
@@ -5098,7 +5094,7 @@
 			"references": [
 				"www/js/modules/dates.js:171",
 				"www/js/modules/dates.js:238",
-				"www/js/modules/weather.js:848"
+				"www/js/modules/weather.js:858"
 			],
 			"notes": []
 		},
@@ -5187,7 +5183,7 @@
 			"references": [
 				"www/js/modules/dates.js:170",
 				"www/js/modules/dates.js:238",
-				"www/js/modules/weather.js:848"
+				"www/js/modules/weather.js:858"
 			],
 			"notes": []
 		},
@@ -5239,8 +5235,8 @@
 		},
 		"Unable to load Bundle Station configuration.": {
 			"references": [
-				"www/js/modules/dashboard.js:495",
-				"www/js/modules/dashboard.js:513",
+				"www/js/modules/dashboard.js:496",
+				"www/js/modules/dashboard.js:514",
 				"www/js/modules/import-export.js:961"
 			],
 			"notes": []
@@ -5254,8 +5250,8 @@
 		},
 		"Unable to load station configuration.": {
 			"references": [
-				"www/js/modules/dashboard.js:659",
-				"www/js/modules/dashboard.js:668",
+				"www/js/modules/dashboard.js:660",
+				"www/js/modules/dashboard.js:669",
 				"www/js/modules/options.js:2224",
 				"www/js/modules/options.js:2233",
 				"www/js/modules/ui-dom.js:655",
@@ -5271,7 +5267,7 @@
 		},
 		"Unable to reach the remote station.": {
 			"references": [
-				"www/js/modules/dashboard.js:552"
+				"www/js/modules/dashboard.js:553"
 			],
 			"notes": []
 		},
@@ -5376,13 +5372,13 @@
 		"Unrecognised": {
 			"references": [
 				"www/js/modules/firmware.js:762",
-				"www/js/modules/weather.js:1049"
+				"www/js/modules/weather.js:1059"
 			],
 			"notes": []
 		},
 		"Unrecognised weather provider": {
 			"references": [
-				"www/js/modules/weather.js:924"
+				"www/js/modules/weather.js:934"
 			],
 			"notes": []
 		},
@@ -5470,10 +5466,10 @@
 		},
 		"Use Master": {
 			"references": [
-				"www/js/modules/dashboard.js:759",
-				"www/js/modules/dashboard.js:765",
-				"www/js/modules/dashboard.js:771",
-				"www/js/modules/dashboard.js:777"
+				"www/js/modules/dashboard.js:760",
+				"www/js/modules/dashboard.js:766",
+				"www/js/modules/dashboard.js:772",
+				"www/js/modules/dashboard.js:778"
 			],
 			"notes": []
 		},
@@ -5561,7 +5557,7 @@
 		},
 		"Using manual weather adjustment": {
 			"references": [
-				"www/js/modules/weather.js:921"
+				"www/js/modules/weather.js:931"
 			],
 			"notes": []
 		},
@@ -5616,7 +5612,7 @@
 		},
 		"Water Level": {
 			"references": [
-				"www/js/modules/dashboard.js:1732",
+				"www/js/modules/dashboard.js:1733",
 				"www/js/modules/dashboard.js:37",
 				"www/js/modules/logs.js:401",
 				"www/js/modules/logs.js:481"
@@ -5735,7 +5731,7 @@
 			"references": [
 				"www/js/modules/dates.js:171",
 				"www/js/modules/dates.js:238",
-				"www/js/modules/weather.js:848"
+				"www/js/modules/weather.js:858"
 			],
 			"notes": []
 		},
@@ -5885,8 +5881,8 @@
 		},
 		"also active via Bundle Station": {
 			"references": [
-				"www/js/modules/dashboard.js:1465",
-				"www/js/modules/dashboard.js:238"
+				"www/js/modules/dashboard.js:1466",
+				"www/js/modules/dashboard.js:239"
 			],
 			"notes": []
 		},
@@ -5993,8 +5989,8 @@
 		},
 		"for": {
 			"references": [
-				"www/js/modules/dashboard.js:1449",
-				"www/js/modules/dashboard.js:230",
+				"www/js/modules/dashboard.js:1450",
+				"www/js/modules/dashboard.js:231",
 				"www/js/modules/status.js:326"
 			],
 			"notes": []
@@ -6135,9 +6131,9 @@
 		},
 		"remaining": {
 			"references": [
-				"www/js/modules/dashboard.js:1453",
-				"www/js/modules/dashboard.js:154",
-				"www/js/modules/dashboard.js:235",
+				"www/js/modules/dashboard.js:1454",
+				"www/js/modules/dashboard.js:155",
+				"www/js/modules/dashboard.js:236",
 				"www/js/modules/status.js:136",
 				"www/js/modules/status.js:178",
 				"www/js/modules/status.js:196",
@@ -6389,151 +6385,151 @@
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/dashboard.js",
-			"line": 76,
+			"line": 77,
 			"key": "Bundle member of"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/dashboard.js",
-			"line": 136,
+			"line": 137,
 			"key": "Running Bundle Station"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/dashboard.js",
-			"line": 154,
+			"line": 155,
 			"key": "remaining"
-		},
-		{
-			"kind": "concatenation-candidate",
-			"source": "www/js/modules/dashboard.js",
-			"line": 229,
-			"key": "Running"
-		},
-		{
-			"kind": "concatenation-candidate",
-			"source": "www/js/modules/dashboard.js",
-			"line": 229,
-			"key": "Scheduled"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/dashboard.js",
 			"line": 230,
-			"key": "for"
-		},
-		{
-			"kind": "concatenation-candidate",
-			"source": "www/js/modules/dashboard.js",
-			"line": 235,
-			"key": "remaining"
-		},
-		{
-			"kind": "concatenation-candidate",
-			"source": "www/js/modules/dashboard.js",
-			"line": 717,
-			"key": "Image"
-		},
-		{
-			"kind": "concatenation-candidate",
-			"source": "www/js/modules/dashboard.js",
-			"line": 730,
-			"key": "RF"
-		},
-		{
-			"kind": "concatenation-candidate",
-			"source": "www/js/modules/dashboard.js",
-			"line": 731,
-			"key": "Remote Station (IP)"
-		},
-		{
-			"kind": "concatenation-candidate",
-			"source": "www/js/modules/dashboard.js",
-			"line": 736,
-			"key": "GPIO"
-		},
-		{
-			"kind": "concatenation-candidate",
-			"source": "www/js/modules/dashboard.js",
-			"line": 737,
-			"key": "HTTP"
-		},
-		{
-			"kind": "concatenation-candidate",
-			"source": "www/js/modules/dashboard.js",
-			"line": 738,
-			"key": "HTTPS"
-		},
-		{
-			"kind": "concatenation-candidate",
-			"source": "www/js/modules/dashboard.js",
-			"line": 739,
-			"key": "Remote Station (OTC)"
-		},
-		{
-			"kind": "concatenation-candidate",
-			"source": "www/js/modules/dashboard.js",
-			"line": 742,
-			"key": "Bundle Station"
-		},
-		{
-			"kind": "concatenation-candidate",
-			"source": "www/js/modules/dashboard.js",
-			"line": 759,
-			"key": "Use Master"
-		},
-		{
-			"kind": "dynamic-key",
-			"source": "www/js/modules/dashboard.js",
-			"line": 866,
-			"expression": "OSApp.Language._( label )"
-		},
-		{
-			"kind": "concatenation-candidate",
-			"source": "www/js/modules/dashboard.js",
-			"line": 929,
-			"key": "Change"
-		},
-		{
-			"kind": "concatenation-candidate",
-			"source": "www/js/modules/dashboard.js",
-			"line": 929,
-			"key": "Image"
-		},
-		{
-			"kind": "concatenation-candidate",
-			"source": "www/js/modules/dashboard.js",
-			"line": 1340,
-			"key": "Requests declined because the queue was full"
-		},
-		{
-			"kind": "concatenation-candidate",
-			"source": "www/js/modules/dashboard.js",
-			"line": 1448,
 			"key": "Running"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/dashboard.js",
-			"line": 1448,
+			"line": 230,
 			"key": "Scheduled"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/dashboard.js",
-			"line": 1449,
+			"line": 231,
 			"key": "for"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/dashboard.js",
-			"line": 1453,
+			"line": 236,
 			"key": "remaining"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/dashboard.js",
-			"line": 1619,
+			"line": 718,
+			"key": "Image"
+		},
+		{
+			"kind": "concatenation-candidate",
+			"source": "www/js/modules/dashboard.js",
+			"line": 731,
+			"key": "RF"
+		},
+		{
+			"kind": "concatenation-candidate",
+			"source": "www/js/modules/dashboard.js",
+			"line": 732,
+			"key": "Remote Station (IP)"
+		},
+		{
+			"kind": "concatenation-candidate",
+			"source": "www/js/modules/dashboard.js",
+			"line": 737,
+			"key": "GPIO"
+		},
+		{
+			"kind": "concatenation-candidate",
+			"source": "www/js/modules/dashboard.js",
+			"line": 738,
+			"key": "HTTP"
+		},
+		{
+			"kind": "concatenation-candidate",
+			"source": "www/js/modules/dashboard.js",
+			"line": 739,
+			"key": "HTTPS"
+		},
+		{
+			"kind": "concatenation-candidate",
+			"source": "www/js/modules/dashboard.js",
+			"line": 740,
+			"key": "Remote Station (OTC)"
+		},
+		{
+			"kind": "concatenation-candidate",
+			"source": "www/js/modules/dashboard.js",
+			"line": 743,
+			"key": "Bundle Station"
+		},
+		{
+			"kind": "concatenation-candidate",
+			"source": "www/js/modules/dashboard.js",
+			"line": 760,
+			"key": "Use Master"
+		},
+		{
+			"kind": "dynamic-key",
+			"source": "www/js/modules/dashboard.js",
+			"line": 867,
+			"expression": "OSApp.Language._( label )"
+		},
+		{
+			"kind": "concatenation-candidate",
+			"source": "www/js/modules/dashboard.js",
+			"line": 930,
+			"key": "Change"
+		},
+		{
+			"kind": "concatenation-candidate",
+			"source": "www/js/modules/dashboard.js",
+			"line": 930,
+			"key": "Image"
+		},
+		{
+			"kind": "concatenation-candidate",
+			"source": "www/js/modules/dashboard.js",
+			"line": 1341,
+			"key": "Requests declined because the queue was full"
+		},
+		{
+			"kind": "concatenation-candidate",
+			"source": "www/js/modules/dashboard.js",
+			"line": 1449,
+			"key": "Running"
+		},
+		{
+			"kind": "concatenation-candidate",
+			"source": "www/js/modules/dashboard.js",
+			"line": 1449,
+			"key": "Scheduled"
+		},
+		{
+			"kind": "concatenation-candidate",
+			"source": "www/js/modules/dashboard.js",
+			"line": 1450,
+			"key": "for"
+		},
+		{
+			"kind": "concatenation-candidate",
+			"source": "www/js/modules/dashboard.js",
+			"line": 1454,
+			"key": "remaining"
+		},
+		{
+			"kind": "concatenation-candidate",
+			"source": "www/js/modules/dashboard.js",
+			"line": 1620,
 			"key": "Enter a duration to manually run "
 		},
 		{
@@ -6665,7 +6661,7 @@
 		{
 			"kind": "dynamic-key",
 			"source": "www/js/modules/language.js",
-			"line": 142,
+			"line": 137,
 			"expression": "OSApp.Language._( name )"
 		},
 		{
@@ -7349,19 +7345,19 @@
 		{
 			"kind": "dynamic-key",
 			"source": "www/js/modules/weather.js",
-			"line": 869,
+			"line": 879,
 			"expression": "OSApp.Language._( weekdays[ date.getDay() ] )"
 		},
 		{
 			"kind": "concatenation-candidate",
 			"source": "www/js/modules/weather.js",
-			"line": 1049,
+			"line": 1059,
 			"key": "Unrecognised"
 		},
 		{
 			"kind": "dynamic-key",
 			"source": "www/js/modules/weather.js",
-			"line": 1070,
+			"line": 1080,
 			"expression": "OSApp.Language._( OSApp.Weather.Constants.adjustmentMethods[ id & ~( 1 << 7 ) ] )"
 		}
 	]

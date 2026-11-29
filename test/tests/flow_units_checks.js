@@ -33,15 +33,15 @@ describe("Flow display units", function() {
 	});
 
 	[true, false].forEach(function(useMetric) {
-		var volume = useMetric ? "20.00 L" : "5.28 gal";
-		var rate = useMetric ? "4.00 L/min" : "1.06 gal/min";
-		var saved = useMetric ? "10.00 L saved" : "2.64 gal saved";
+		var volume = useMetric ? "20.00 mL" : "5.28 gal";
+		var rate = useMetric ? "4.00 mL/min" : "1.06 gal/min";
+		var saved = useMetric ? "10.00 mL saved" : "2.64 gal saved";
 		it("formats values and zero readings in " + (useMetric ? "liters" : "US gallons"), function() {
 			OSApp.currentDevice.isMetric = useMetric;
 			assert.equal(OSApp.Utils.formatFlowVolume(20), volume);
 			assert.equal(OSApp.Utils.formatFlowRate(4), rate);
-			assert.equal(OSApp.Utils.formatFlowVolume(0), useMetric ? "0.00 L" : "0.00 gal");
-			assert.equal(OSApp.Utils.formatFlowRate(0), useMetric ? "0.00 L/min" : "0.00 gal/min");
+			assert.equal(OSApp.Utils.formatFlowVolume(0), useMetric ? "0.00 mL" : "0.00 gal");
+			assert.equal(OSApp.Utils.formatFlowRate(0), useMetric ? "0.00 mL/min" : "0.00 gal/min");
 			assert.equal(OSApp.Utils.flowCountToVolume(20), 20, "internal volume remains liters");
 			assert.equal(OSApp.Utils.flowRateToVolume(4), 4, "internal flow remains liters/minute");
 		});

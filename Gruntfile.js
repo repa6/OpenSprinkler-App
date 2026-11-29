@@ -86,19 +86,17 @@ module.exports = function( grunt ) {
 	grunt.registerTask( "stageFirmware", function() {
 		const output = "build/firmware/";
 		const files = grunt.file.expand({ cwd: "www", filter: "isFile" }, [
-			"css/**", "js/**/*.js", "vendor-js/*.js", "img/**", "locale/*.js", "*.html", "manifest.json", "sw.js"
+			"css/**", "js/**/*.js", "vendor-js/*.js", "img/**", "locale/*.js", "*.html", "manifest.json", "sw.js", "res/ios-web/**"
 		]);
-		const resources = grunt.file.expand({ filter: "isFile" }, "res/ios-web/**");
 
 		// Remove obsolete assets when a build is repeated locally.
 		grunt.file.delete(output);
 		files.forEach(file => grunt.file.copy("www/" + file, output + file));
-		resources.forEach(file => grunt.file.copy(file, output + file));
 		grunt.file.copy("build/modules.json", output + "modules.json");
 
 		// Hash paths and contents so every dependent asset belongs to one build,
 		// including rebuilds that keep the same application version.
-		const assets = files.concat(resources, "modules.json").sort();
+		const assets = files.concat("modules.json").sort();
 		const hash = require("crypto").createHash("sha256");
 		assets.forEach(file => {
 			hash.update(file + "\0");

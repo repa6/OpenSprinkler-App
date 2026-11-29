@@ -880,7 +880,7 @@ OSApp.Sites.newLoad = function() {
 	// Get the current site name from the site select drop down
 	var name = $( "#site-selector" ).val(),
 		loading = $( "<div>" )
-			.append( $( "<div>" ).addClass( "logo" ) )
+			.append( $( "<div>" ).addClass( "logo" ).css( "width", "170px" ) )
 			.append( $( "<h1>" ).css( "padding-top", "5px" ).text( OSApp.Language._( "Connecting to" ) + " " + name ) )
 			.append( $( "<p>" ).addClass( "cancel tight center inline-icon" )
 				.append( $( "<span>" ).addClass( "btn-no-border ui-btn ui-icon-delete ui-btn-icon-notext" ) )

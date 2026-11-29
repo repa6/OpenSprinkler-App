@@ -158,7 +158,7 @@
 		"Current": "กระแสไฟฟ้า",
 		"Current Sensor Value": "ค่าเซนเซอร์ปัจจุบัน",
 		"Current Value": "ค่าปัจจุบัน",
-		"Current Weather": "สภาพอากาศปัจจุบัน",
+		"Current Weather": "",
 		"Custom Adjustment": "การปรับแบบกำหนดเอง",
 		"Cycle and Soak": "รดน้ำเป็นรอบและพักซึม",
 		"Cycle and Soak reported an error. Some stations may water without cycling. If this persists after restarting the controller, reset the cycle and soak settings.": "การรดน้ำเป็นรอบและพักซึมรายงานข้อผิดพลาด บางโซนอาจรดน้ำต่อเนื่องโดยไม่แบ่งรอบ หากยังเกิดหลังเริ่มตัวควบคุมใหม่ ให้รีเซ็ตการตั้งค่ารดน้ำเป็นรอบและพักซึม",

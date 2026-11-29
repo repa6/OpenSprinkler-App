@@ -158,7 +158,7 @@
 		"Current": "የኤሌክትሪክ ፍሰት",
 		"Current Sensor Value": "የአሁኑ የዳሳሽ እሴት",
 		"Current Value": "የአሁኑ እሴት",
-		"Current Weather": "የአሁኑ የአየር ሁኔታ",
+		"Current Weather": "",
 		"Custom Adjustment": "ብጁ ማስተካከያ",
 		"Cycle and Soak": "ዑደት እና ማስረግ",
 		"Cycle and Soak reported an error. Some stations may water without cycling. If this persists after restarting the controller, reset the cycle and soak settings.": "ዑደት እና ማስረግ ስህተት አጋጥሞታል። አንዳንድ ጣቢያዎች ያለ ዑደት ክፍፍል ውሃ ሊያጠጡ ይችላሉ። መቆጣጠሪያውን እንደገና ካስነሱ በኋላ ችግሩ ከቀጠለ፣ የዑደት እና ማስረግ ቅንብሮችን ወደ ነባሪ ይመልሱ።",

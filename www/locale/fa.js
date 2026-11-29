@@ -158,7 +158,7 @@
 		"Current": "جریان برق",
 		"Current Sensor Value": "مقدار فعلی حسگر",
 		"Current Value": "مقدار فعلی",
-		"Current Weather": "آب‌وهوای فعلی",
+		"Current Weather": "",
 		"Custom Adjustment": "تنظیم سفارشی",
 		"Cycle and Soak": "چرخه و نفوذ",
 		"Cycle and Soak reported an error. Some stations may water without cycling. If this persists after restarting the controller, reset the cycle and soak settings.": "چرخه و نفوذ خطایی گزارش کرد. ممکن است برخی کانال‌ها بدون چرخه‌بندی آبیاری کنند. اگر پس از راه‌اندازی مجدد کنترلر ادامه داشت، تنظیمات چرخه و نفوذ را بازنشانی کنید.",

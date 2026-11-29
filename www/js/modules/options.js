@@ -2068,7 +2068,7 @@ OSApp.Options.showOptions = function( expandItem ) {
 						"<td style='width:60%'><input data-mini='true' type='number' min='0' step='any' id='sn-fpr' value='" + ( parseFloat( conf.fpr ) || 0 ) + "'></td>" +
 						"<td class='tight-select' style='width:40%'>" +
 							"<select id='sn-fpr-unit' data-mini='true'>" +
-								"<option value='liter'" + ( conf.fprUnit === "gallon" ? "" : " selected" ) + ">L/pulse</option>" +
+								"<option value='liter'" + ( conf.fprUnit === "gallon" ? "" : " selected" ) + ">mL/pulse</option>" +
 								"<option value='gallon'" + ( conf.fprUnit === "gallon" ? " selected" : "" ) + ">Gal/pulse</option>" +
 							"</select>" +
 						"</td>" +

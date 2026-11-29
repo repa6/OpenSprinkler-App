@@ -158,7 +158,7 @@
 		"Current": "Гүйдэл",
 		"Current Sensor Value": "Мэдрэгчийн одоогийн утга",
 		"Current Value": "Одоогийн утга",
-		"Current Weather": "Одоогийн цаг агаар",
+		"Current Weather": "",
 		"Custom Adjustment": "Өөрийн тохируулга",
 		"Cycle and Soak": "Мөчлөгт усалгаа ба шингээх завсарлага",
 		"Cycle and Soak reported an error. Some stations may water without cycling. If this persists after restarting the controller, reset the cycle and soak settings.": "Мөчлөгт усалгаа ба шингээх завсарлагад алдаа гарлаа. Зарим бүс мөчлөггүй усалж магадгүй. Удирдлагыг дахин асаасны дараа алдаа хэвээр байвал мөчлөг ба шингээх завсарлагын тохиргоог анхны утгад буцаана уу.",

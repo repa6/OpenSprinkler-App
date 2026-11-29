@@ -158,7 +158,7 @@
 		"Current": "Akım",
 		"Current Sensor Value": "Güncel Sensör Değeri",
 		"Current Value": "Güncel Değer",
-		"Current Weather": "Güncel Hava Durumu",
+		"Current Weather": "",
 		"Custom Adjustment": "Özel Ayarlama",
 		"Cycle and Soak": "Döngü ve Emilim",
 		"Cycle and Soak reported an error. Some stations may water without cycling. If this persists after restarting the controller, reset the cycle and soak settings.": "Döngü ve Emilim bir hata bildirdi. Bazı istasyonlar döngüler olmadan sulama yapabilir. Denetleyiciyi yeniden başlattıktan sonra sorun sürerse döngü ve emilim ayarlarını sıfırlayın.",

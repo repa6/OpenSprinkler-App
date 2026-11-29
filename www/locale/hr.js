@@ -158,7 +158,7 @@
 		"Current": "Struja",
 		"Current Sensor Value": "Trenutačna vrijednost senzora",
 		"Current Value": "Trenutačna vrijednost",
-		"Current Weather": "Trenutačni vremenski uvjeti",
+		"Current Weather": "",
 		"Custom Adjustment": "Vlastita prilagodba",
 		"Cycle and Soak": "Ciklus i upijanje",
 		"Cycle and Soak reported an error. Some stations may water without cycling. If this persists after restarting the controller, reset the cycle and soak settings.": "Funkcija Ciklus i upijanje prijavila je pogrešku. Neke stanice mogu zalijevati bez ciklusa. Ako se problem nastavi nakon ponovnog pokretanja kontrolera, vratite postavke ciklusa i upijanja na početne vrijednosti.",

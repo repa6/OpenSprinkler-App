@@ -158,7 +158,7 @@
 		"Current": "Ένταση ρεύματος",
 		"Current Sensor Value": "Τρέχουσα τιμή αισθητήρα",
 		"Current Value": "Τρέχουσα τιμή",
-		"Current Weather": "Τρέχων καιρός",
+		"Current Weather": "",
 		"Custom Adjustment": "Προσαρμογή χρήστη",
 		"Cycle and Soak": "Κύκλοι και απορρόφηση",
 		"Cycle and Soak reported an error. Some stations may water without cycling. If this persists after restarting the controller, reset the cycle and soak settings.": "Η λειτουργία κύκλων και απορρόφησης ανέφερε σφάλμα. Ορισμένοι σταθμοί μπορεί να ποτίζουν χωρίς κύκλους. Αν αυτό συνεχίζεται μετά την επανεκκίνηση του ελεγκτή, επαναφέρετε τις ρυθμίσεις κύκλων και απορρόφησης.",

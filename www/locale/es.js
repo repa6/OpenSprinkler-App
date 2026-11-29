@@ -158,7 +158,7 @@
 		"Current": "Corriente",
 		"Current Sensor Value": "Valor actual del sensor",
 		"Current Value": "Valor actual",
-		"Current Weather": "Condiciones meteorológicas actuales",
+		"Current Weather": "",
 		"Custom Adjustment": "Ajuste personalizado",
 		"Cycle and Soak": "Ciclo e infiltración",
 		"Cycle and Soak reported an error. Some stations may water without cycling. If this persists after restarting the controller, reset the cycle and soak settings.": "Se ha detectado un error en «Ciclo e infiltración». Es posible que algunas estaciones rieguen sin ciclos. Si el problema persiste después de reiniciar el controlador, restablezca la configuración de ciclo e infiltración.",

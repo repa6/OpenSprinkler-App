@@ -78,7 +78,7 @@ msgstr ""
 msgid "About %d minutes remaining"
 msgstr ""
 
-#: www/js/modules/dashboard.js:783
+#: www/js/modules/dashboard.js:784
 msgid "Activate Relay"
 msgstr ""
 
@@ -86,14 +86,14 @@ msgstr ""
 msgid "Activated"
 msgstr ""
 
-#: www/js/modules/dashboard.js:394
+#: www/js/modules/dashboard.js:395
 msgid "Active State"
 msgstr ""
 
-#: www/js/modules/dashboard.js:139
-#: www/js/modules/dashboard.js:1439
-#: www/js/modules/dashboard.js:159
-#: www/js/modules/dashboard.js:225
+#: www/js/modules/dashboard.js:140
+#: www/js/modules/dashboard.js:1440
+#: www/js/modules/dashboard.js:160
+#: www/js/modules/dashboard.js:226
 msgid "Active via Bundle Station"
 msgstr ""
 
@@ -101,7 +101,7 @@ msgstr ""
 msgid "Actual"
 msgstr ""
 
-#: www/js/modules/dashboard.js:717
+#: www/js/modules/dashboard.js:718
 #: www/js/modules/programs.js:234
 #: www/js/modules/sensors.js:2282
 #: www/js/modules/sites.js:368
@@ -395,7 +395,7 @@ msgstr ""
 #: www/js/modules/sensors.js:3238
 #: www/js/modules/sites.js:359
 #: www/js/modules/ui-dom.js:492
-#: www/js/modules/weather.js:806
+#: www/js/modules/weather.js:816
 msgid "Back"
 msgstr ""
 
@@ -411,13 +411,13 @@ msgstr ""
 msgid "Baseline ETo"
 msgstr ""
 
-#: www/js/modules/dashboard.js:682
+#: www/js/modules/dashboard.js:683
 msgid "Basic"
 msgstr ""
 
-#: www/js/modules/dashboard.js:1415
 #: www/js/modules/dashboard.js:1416
-#: www/js/modules/dashboard.js:179
+#: www/js/modules/dashboard.js:1417
+#: www/js/modules/dashboard.js:180
 #: www/js/modules/programs.js:2427
 msgid "Basic Settings"
 msgstr ""
@@ -456,44 +456,44 @@ msgstr ""
 msgid "Bulgarian"
 msgstr ""
 
-#: www/js/modules/dashboard.js:147
+#: www/js/modules/dashboard.js:148
 #: www/js/modules/options.js:2001
 msgid "Bundle Member"
 msgstr ""
 
-#: www/js/modules/dashboard.js:742
+#: www/js/modules/dashboard.js:743
 #: www/js/modules/options.js:2000
 #: www/js/modules/stations.js:184
 #: www/js/modules/status.js:173
 msgid "Bundle Station"
 msgstr ""
 
-#: www/js/modules/dashboard.js:1138
+#: www/js/modules/dashboard.js:1139
 msgid ""
 "Bundle Station configuration was rejected. Station settings have been "
 "refreshed."
 msgstr ""
 
-#: www/js/modules/dashboard.js:504
+#: www/js/modules/dashboard.js:505
 msgid "Bundle Station members changed. Review the selection and try again."
 msgstr ""
 
-#: www/js/modules/dashboard.js:76
+#: www/js/modules/dashboard.js:77
 msgid "Bundle member of"
 msgstr ""
 
-#: www/js/modules/weather.js:1087
+#: www/js/modules/weather.js:1097
 msgid "California Restriction"
 msgstr ""
 
-#: www/js/modules/dashboard.js:570
+#: www/js/modules/dashboard.js:571
 #: www/js/modules/network.js:171
 #: www/js/modules/programs.js:3612
 msgid "Cancel"
 msgstr ""
 
-#: www/js/modules/dashboard.js:717
-#: www/js/modules/dashboard.js:929
+#: www/js/modules/dashboard.js:718
+#: www/js/modules/dashboard.js:930
 msgid "Change"
 msgstr ""
 
@@ -517,7 +517,7 @@ msgstr ""
 msgid "Change Pause"
 msgstr ""
 
-#: www/js/modules/weather.js:951
+#: www/js/modules/weather.js:961
 msgid "Change Rain Delay"
 msgstr ""
 
@@ -525,11 +525,11 @@ msgstr ""
 msgid "Change Token"
 msgstr ""
 
-#: www/js/modules/dashboard.js:706
+#: www/js/modules/dashboard.js:707
 msgid "Changing group designation is prohibited while station is running"
 msgstr ""
 
-#: www/js/modules/dashboard.js:415
+#: www/js/modules/dashboard.js:416
 msgid "Characters remaining"
 msgstr ""
 
@@ -661,7 +661,7 @@ msgstr ""
 msgid "Connection timed-out. Please try again."
 msgstr ""
 
-#: www/js/modules/dashboard.js:571
+#: www/js/modules/dashboard.js:572
 #: www/js/modules/sites.js:1132
 msgid "Continue"
 msgstr ""
@@ -706,10 +706,6 @@ msgstr ""
 msgid "Current Value"
 msgstr ""
 
-#: www/js/modules/weather.js:774
-msgid "Current Weather"
-msgstr ""
-
 #: www/js/modules/programs.js:551
 msgid "Custom Adjustment"
 msgstr ""
@@ -718,14 +714,14 @@ msgstr ""
 msgid "Cycle and Soak"
 msgstr ""
 
-#: www/js/modules/dashboard.js:1330
+#: www/js/modules/dashboard.js:1331
 msgid ""
 "Cycle and Soak reported an error. Some stations may water without cycling. "
 "If this persists after restarting the controller, reset the cycle and soak "
 "settings."
 msgstr ""
 
-#: www/js/modules/dashboard.js:461
+#: www/js/modules/dashboard.js:462
 msgid "Cycle and soak times must be between 1 and 240 minutes."
 msgstr ""
 
@@ -869,7 +865,7 @@ msgid "Device password is not secure"
 msgstr ""
 
 #: www/index.html:106
-#: www/js/modules/dashboard.js:819
+#: www/js/modules/dashboard.js:820
 #: www/js/modules/ui-dom.js:616
 #: www/js/modules/ui-dom.js:731
 msgid "Disable"
@@ -911,7 +907,7 @@ msgstr ""
 msgid "Do you want to continue?"
 msgstr ""
 
-#: www/js/modules/dashboard.js:1671
+#: www/js/modules/dashboard.js:1672
 msgid "Do you want to delete the current image?"
 msgstr ""
 
@@ -933,7 +929,7 @@ msgstr ""
 msgid "Do you want to stop the currently running program?"
 msgstr ""
 
-#: www/js/modules/dashboard.js:1609
+#: www/js/modules/dashboard.js:1610
 msgid "Do you want to stop the selected station?"
 msgstr ""
 
@@ -945,7 +941,7 @@ msgstr ""
 msgid "Do you want to turn off rain delay?"
 msgstr ""
 
-#: www/js/modules/dashboard.js:1612
+#: www/js/modules/dashboard.js:1613
 msgid "Do you want to unschedule the selected station?"
 msgstr ""
 
@@ -984,7 +980,7 @@ msgstr ""
 
 #: www/js/modules/ui-dom.js:1467
 #: www/js/modules/ui-dom.js:1544
-#: www/js/modules/weather.js:953
+#: www/js/modules/weather.js:963
 msgid "Duration"
 msgstr ""
 
@@ -1078,7 +1074,7 @@ msgstr ""
 msgid "Enable Logging"
 msgstr ""
 
-#: www/js/modules/weather.js:960
+#: www/js/modules/weather.js:970
 msgid ""
 "Enable manual rain delay by entering a value into the input below. To turn "
 "off a currently enabled rain delay use a value of 0."
@@ -1115,11 +1111,11 @@ msgstr ""
 msgid "Enter IP Address"
 msgstr ""
 
-#: www/js/modules/dashboard.js:1619
+#: www/js/modules/dashboard.js:1620
 msgid "Enter a duration to manually run "
 msgstr ""
 
-#: www/js/modules/weather.js:1056
+#: www/js/modules/weather.js:1066
 msgid "Error"
 msgstr ""
 
@@ -1256,7 +1252,7 @@ msgstr ""
 msgid "File"
 msgstr ""
 
-#: www/js/modules/dashboard.js:284
+#: www/js/modules/dashboard.js:285
 msgid "Filter stations"
 msgstr ""
 
@@ -1314,12 +1310,12 @@ msgstr ""
 msgid "Flow Sensor Update"
 msgstr ""
 
-#: www/js/modules/weather.js:803
+#: www/js/modules/weather.js:813
 msgid "Forecast"
 msgstr ""
 
-#: www/js/modules/weather.js:856
-#: www/js/modules/weather.js:875
+#: www/js/modules/weather.js:866
+#: www/js/modules/weather.js:885
 msgid "Forecasted Rain"
 msgstr ""
 
@@ -1329,7 +1325,7 @@ msgstr ""
 
 #: www/js/modules/dates.js:171
 #: www/js/modules/dates.js:238
-#: www/js/modules/weather.js:848
+#: www/js/modules/weather.js:858
 msgid "Fri"
 msgstr ""
 
@@ -1343,12 +1339,12 @@ msgstr ""
 msgid "From (mm/dd)"
 msgstr ""
 
-#: www/js/modules/dashboard.js:736
+#: www/js/modules/dashboard.js:737
 #: www/js/modules/stations.js:176
 msgid "GPIO"
 msgstr ""
 
-#: www/js/modules/dashboard.js:380
+#: www/js/modules/dashboard.js:381
 msgid "GPIO Pin"
 msgstr ""
 
@@ -1376,11 +1372,11 @@ msgstr ""
 msgid "Grouping:"
 msgstr ""
 
-#: www/js/modules/dashboard.js:396
+#: www/js/modules/dashboard.js:397
 msgid "HIGH"
 msgstr ""
 
-#: www/js/modules/dashboard.js:737
+#: www/js/modules/dashboard.js:738
 #: www/js/modules/stations.js:178
 msgid "HTTP"
 msgstr ""
@@ -1389,7 +1385,7 @@ msgstr ""
 msgid "HTTP Port (restart required)"
 msgstr ""
 
-#: www/js/modules/dashboard.js:738
+#: www/js/modules/dashboard.js:739
 #: www/js/modules/stations.js:180
 msgid "HTTPS"
 msgstr ""
@@ -1414,7 +1410,7 @@ msgstr ""
 msgid "Hide"
 msgstr ""
 
-#: www/js/modules/weather.js:871
+#: www/js/modules/weather.js:881
 msgid "High"
 msgstr ""
 
@@ -1480,28 +1476,28 @@ msgstr ""
 msgid "Ignore Password"
 msgstr ""
 
-#: www/js/modules/dashboard.js:789
+#: www/js/modules/dashboard.js:790
 msgid "Ignore Rain"
 msgstr ""
 
-#: www/js/modules/dashboard.js:795
+#: www/js/modules/dashboard.js:796
 msgid "Ignore Sensor 1"
 msgstr ""
 
-#: www/js/modules/dashboard.js:801
+#: www/js/modules/dashboard.js:802
 msgid "Ignore Sensor 2"
 msgstr ""
 
-#: www/js/modules/dashboard.js:807
+#: www/js/modules/dashboard.js:808
 msgid "Ignore Sensor 3"
 msgstr ""
 
-#: www/js/modules/dashboard.js:813
+#: www/js/modules/dashboard.js:814
 msgid "Ignore Sensor 4"
 msgstr ""
 
-#: www/js/modules/dashboard.js:717
-#: www/js/modules/dashboard.js:929
+#: www/js/modules/dashboard.js:718
+#: www/js/modules/dashboard.js:930
 msgid "Image"
 msgstr ""
 
@@ -1616,7 +1612,7 @@ msgstr ""
 msgid "LCD Screen"
 msgstr ""
 
-#: www/js/modules/dashboard.js:397
+#: www/js/modules/dashboard.js:398
 msgid "LOW"
 msgstr ""
 
@@ -1688,7 +1684,7 @@ msgid "Loading sensor data"
 msgstr ""
 
 #: www/index.html:101
-#: www/js/modules/language.js:139
+#: www/js/modules/language.js:134
 msgid "Localization"
 msgstr ""
 
@@ -1714,7 +1710,7 @@ msgstr ""
 msgid "Logs have been cleared"
 msgstr ""
 
-#: www/js/modules/weather.js:870
+#: www/js/modules/weather.js:880
 msgid "Low"
 msgstr ""
 
@@ -1783,9 +1779,9 @@ msgstr ""
 msgid "Master"
 msgstr ""
 
-#: www/js/modules/dashboard.js:1399
 #: www/js/modules/dashboard.js:1400
-#: www/js/modules/dashboard.js:179
+#: www/js/modules/dashboard.js:1401
+#: www/js/modules/dashboard.js:180
 #: www/js/modules/options.js:2243
 msgid "Master Station"
 msgstr ""
@@ -1870,7 +1866,7 @@ msgstr ""
 msgid "Min sensor value"
 msgstr ""
 
-#: www/js/modules/dashboard.js:311
+#: www/js/modules/dashboard.js:312
 msgid "Minimum runtime"
 msgstr ""
 
@@ -1885,7 +1881,7 @@ msgstr ""
 
 #: www/js/modules/dates.js:170
 #: www/js/modules/dates.js:238
-#: www/js/modules/weather.js:848
+#: www/js/modules/weather.js:858
 msgid "Mon"
 msgstr ""
 
@@ -2005,7 +2001,7 @@ msgstr ""
 #: www/js/modules/programs.js:2255
 #: www/js/modules/programs.js:2578
 #: www/js/modules/sensors.js:689
-#: www/js/modules/weather.js:1083
+#: www/js/modules/weather.js:1093
 msgid "None"
 msgstr ""
 
@@ -2027,7 +2023,7 @@ msgstr ""
 msgid "Not specified"
 msgstr ""
 
-#: www/js/modules/dashboard.js:414
+#: www/js/modules/dashboard.js:415
 msgid ""
 "Note: There is a limit on the number of character used to configure this "
 "station type."
@@ -2055,7 +2051,7 @@ msgstr ""
 msgid "Nov"
 msgstr ""
 
-#: www/js/modules/weather.js:851
+#: www/js/modules/weather.js:861
 msgid "Now"
 msgstr ""
 
@@ -2071,7 +2067,7 @@ msgstr ""
 msgid "Number of Stations"
 msgstr ""
 
-#: www/js/modules/dashboard.js:124
+#: www/js/modules/dashboard.js:125
 msgid "OK"
 msgstr ""
 
@@ -2094,11 +2090,11 @@ msgstr ""
 msgid "Off Adj."
 msgstr ""
 
-#: www/js/modules/dashboard.js:411
+#: www/js/modules/dashboard.js:412
 msgid "Off Command"
 msgstr ""
 
-#: www/js/modules/weather.js:1054
+#: www/js/modules/weather.js:1064
 msgid "Offline"
 msgstr ""
 
@@ -2110,7 +2106,7 @@ msgstr ""
 msgid "On Adj."
 msgstr ""
 
-#: www/js/modules/dashboard.js:409
+#: www/js/modules/dashboard.js:410
 msgid "On Command"
 msgstr ""
 
@@ -2122,7 +2118,7 @@ msgstr ""
 msgid "Onboard Analog"
 msgstr ""
 
-#: www/js/modules/weather.js:1058
+#: www/js/modules/weather.js:1068
 msgid "Online"
 msgstr ""
 
@@ -2179,7 +2175,7 @@ msgstr ""
 msgid "Option"
 msgstr ""
 
-#: www/js/modules/dashboard.js:683
+#: www/js/modules/dashboard.js:684
 #: www/js/modules/logs.js:40
 #: www/js/modules/programs.js:259
 #: www/js/modules/sensors.js:1782
@@ -2194,7 +2190,7 @@ msgstr ""
 msgid "Order Stations by Name"
 msgstr ""
 
-#: www/js/modules/dashboard.js:684
+#: www/js/modules/dashboard.js:685
 msgid "Output"
 msgstr ""
 
@@ -2228,7 +2224,7 @@ msgstr ""
 msgid "Password changed successfully"
 msgstr ""
 
-#: www/js/modules/dashboard.js:556
+#: www/js/modules/dashboard.js:557
 msgid ""
 "Password on remote controller does not match the password on this "
 "OSApp.currentSession.controller."
@@ -2335,39 +2331,39 @@ msgstr ""
 msgid "Power On"
 msgstr ""
 
-#: www/js/modules/weather.js:915
+#: www/js/modules/weather.js:925
 msgid "Powered by AccuWeather"
 msgstr ""
 
-#: www/js/modules/weather.js:889
+#: www/js/modules/weather.js:899
 msgid "Powered by Apple"
 msgstr ""
 
-#: www/js/modules/weather.js:899
+#: www/js/modules/weather.js:909
 msgid "Powered by Bright Sky+DWD"
 msgstr ""
 
-#: www/js/modules/weather.js:893
+#: www/js/modules/weather.js:903
 msgid "Powered by Dark Sky"
 msgstr ""
 
-#: www/js/modules/weather.js:903
+#: www/js/modules/weather.js:913
 msgid "Powered by Open Meteo"
 msgstr ""
 
-#: www/js/modules/weather.js:896
+#: www/js/modules/weather.js:906
 msgid "Powered by OpenWeather"
 msgstr ""
 
-#: www/js/modules/weather.js:911
+#: www/js/modules/weather.js:921
 msgid "Powered by PirateWeather"
 msgstr ""
 
-#: www/js/modules/weather.js:907
+#: www/js/modules/weather.js:917
 msgid "Powered by Weather Underground"
 msgstr ""
 
-#: www/js/modules/weather.js:918
+#: www/js/modules/weather.js:928
 msgid "Powered by your Local PWS"
 msgstr ""
 
@@ -2472,12 +2468,12 @@ msgstr ""
 msgid "Quick Programs"
 msgstr ""
 
-#: www/js/modules/dashboard.js:730
+#: www/js/modules/dashboard.js:731
 #: www/js/modules/stations.js:172
 msgid "RF"
 msgstr ""
 
-#: www/js/modules/dashboard.js:333
+#: www/js/modules/dashboard.js:334
 msgid "RF Code"
 msgstr ""
 
@@ -2513,7 +2509,7 @@ msgstr ""
 msgid "Rain Sensor"
 msgstr ""
 
-#: www/js/modules/weather.js:1113
+#: www/js/modules/weather.js:1123
 msgid "Rain delay has been successfully set"
 msgstr ""
 
@@ -2544,7 +2540,7 @@ msgstr ""
 
 #: www/js/modules/logs.js:644
 #: www/js/modules/sensors.js:3244
-#: www/js/modules/weather.js:812
+#: www/js/modules/weather.js:822
 msgid "Refresh"
 msgstr ""
 
@@ -2567,7 +2563,7 @@ msgid ""
 "disables the pulsing option."
 msgstr ""
 
-#: www/js/modules/dashboard.js:340
+#: www/js/modules/dashboard.js:341
 msgid "Remote Address"
 msgstr ""
 
@@ -2575,25 +2571,25 @@ msgstr ""
 msgid "Remote Extension mode is active"
 msgstr ""
 
-#: www/js/modules/dashboard.js:350
+#: www/js/modules/dashboard.js:351
 msgid "Remote OTC Token"
 msgstr ""
 
-#: www/js/modules/dashboard.js:342
+#: www/js/modules/dashboard.js:343
 msgid "Remote Port"
 msgstr ""
 
-#: www/js/modules/dashboard.js:344
-#: www/js/modules/dashboard.js:352
+#: www/js/modules/dashboard.js:345
+#: www/js/modules/dashboard.js:353
 msgid "Remote Station"
 msgstr ""
 
-#: www/js/modules/dashboard.js:731
+#: www/js/modules/dashboard.js:732
 #: www/js/modules/stations.js:174
 msgid "Remote Station (IP)"
 msgstr ""
 
-#: www/js/modules/dashboard.js:739
+#: www/js/modules/dashboard.js:740
 #: www/js/modules/stations.js:182
 msgid "Remote Station (OTC)"
 msgstr ""
@@ -2602,17 +2598,17 @@ msgstr ""
 msgid "Remote access is not enabled"
 msgstr ""
 
-#: www/js/modules/dashboard.js:560
+#: www/js/modules/dashboard.js:561
 msgid ""
 "Remote controller is not configured as an extender. Would you like to do "
 "this now?"
 msgstr ""
 
-#: www/js/modules/dashboard.js:471
+#: www/js/modules/dashboard.js:472
 msgid "Remove this station from its Bundle Station before changing its type."
 msgstr ""
 
-#: www/js/modules/dashboard.js:308
+#: www/js/modules/dashboard.js:309
 msgid "Remove unavailable members before saving."
 msgstr ""
 
@@ -2640,7 +2636,7 @@ msgstr ""
 msgid "Replace local with cloud"
 msgstr ""
 
-#: www/js/modules/dashboard.js:1340
+#: www/js/modules/dashboard.js:1341
 msgid "Requests declined because the queue was full"
 msgstr ""
 
@@ -2670,11 +2666,11 @@ msgstr ""
 msgid "Reset Zoom"
 msgstr ""
 
-#: www/js/modules/dashboard.js:1331
+#: www/js/modules/dashboard.js:1332
 msgid "Reset cycle and soak settings"
 msgstr ""
 
-#: www/js/modules/dashboard.js:1332
+#: www/js/modules/dashboard.js:1333
 msgid "Reset cycle and soak settings for all stations?"
 msgstr ""
 
@@ -2755,12 +2751,12 @@ msgstr ""
 msgid "Run-once program has been scheduled"
 msgstr ""
 
-#: www/js/modules/dashboard.js:1448
-#: www/js/modules/dashboard.js:229
+#: www/js/modules/dashboard.js:1449
+#: www/js/modules/dashboard.js:230
 msgid "Running"
 msgstr ""
 
-#: www/js/modules/dashboard.js:136
+#: www/js/modules/dashboard.js:137
 msgid "Running Bundle Station"
 msgstr ""
 
@@ -2782,7 +2778,7 @@ msgstr ""
 
 #: www/js/modules/dates.js:171
 #: www/js/modules/dates.js:238
-#: www/js/modules/weather.js:848
+#: www/js/modules/weather.js:858
 msgid "Sat"
 msgstr ""
 
@@ -2832,8 +2828,8 @@ msgstr ""
 msgid "Scanning for OpenSprinkler Pi (1.8.3)"
 msgstr ""
 
-#: www/js/modules/dashboard.js:1448
-#: www/js/modules/dashboard.js:229
+#: www/js/modules/dashboard.js:1449
+#: www/js/modules/dashboard.js:230
 msgid "Scheduled"
 msgstr ""
 
@@ -2887,7 +2883,7 @@ msgid ""
 "delays, missed responses, or skipped short watering events."
 msgstr ""
 
-#: www/js/modules/dashboard.js:326
+#: www/js/modules/dashboard.js:327
 msgid ""
 "Select the station type using the dropdown selector above and configure the "
 "station properties."
@@ -2898,7 +2894,7 @@ msgstr ""
 msgid "Select your preferred weather service provider."
 msgstr ""
 
-#: www/js/modules/dashboard.js:310
+#: www/js/modules/dashboard.js:311
 msgid "Selected"
 msgstr ""
 
@@ -2998,13 +2994,13 @@ msgstr ""
 msgid "Sep"
 msgstr ""
 
-#: www/js/modules/dashboard.js:698
+#: www/js/modules/dashboard.js:699
 #: www/js/modules/options.js:834
 msgid "Sequential"
 msgstr ""
 
 #: www/js/modules/cards.js:37
-#: www/js/modules/dashboard.js:704
+#: www/js/modules/dashboard.js:705
 msgid "Sequential Group"
 msgstr ""
 
@@ -3012,11 +3008,11 @@ msgstr ""
 msgid "Server"
 msgstr ""
 
-#: www/js/modules/dashboard.js:405
+#: www/js/modules/dashboard.js:406
 msgid "Server Name"
 msgstr ""
 
-#: www/js/modules/dashboard.js:407
+#: www/js/modules/dashboard.js:408
 msgid "Server Port"
 msgstr ""
 
@@ -3159,7 +3155,7 @@ msgstr ""
 msgid "Sprinkler Stations"
 msgstr ""
 
-#: www/js/modules/dashboard.js:729
+#: www/js/modules/dashboard.js:730
 msgid "Standard"
 msgstr ""
 
@@ -3210,11 +3206,11 @@ msgstr ""
 msgid "Station Handling"
 msgstr ""
 
-#: www/js/modules/dashboard.js:687
+#: www/js/modules/dashboard.js:688
 msgid "Station Name"
 msgstr ""
 
-#: www/js/modules/dashboard.js:711
+#: www/js/modules/dashboard.js:712
 msgid "Station Notes"
 msgstr ""
 
@@ -3226,15 +3222,15 @@ msgstr ""
 msgid "Station Timer"
 msgstr ""
 
-#: www/js/modules/dashboard.js:727
+#: www/js/modules/dashboard.js:728
 msgid "Station Type"
 msgstr ""
 
-#: www/js/modules/dashboard.js:1631
+#: www/js/modules/dashboard.js:1632
 msgid "Station has been queued"
 msgstr ""
 
-#: www/js/modules/dashboard.js:1660
+#: www/js/modules/dashboard.js:1661
 msgid "Station has been stopped"
 msgstr ""
 
@@ -3252,7 +3248,7 @@ msgstr ""
 msgid "Stations Currently Paused"
 msgstr ""
 
-#: www/js/modules/dashboard.js:1124
+#: www/js/modules/dashboard.js:1125
 #: www/js/modules/options.js:148
 msgid "Stations have been updated"
 msgstr ""
@@ -3283,7 +3279,7 @@ msgstr ""
 
 #: www/js/modules/analog.js:228
 #: www/js/modules/analog.js:404
-#: www/js/modules/dashboard.js:827
+#: www/js/modules/dashboard.js:828
 #: www/js/modules/network.js:375
 #: www/js/modules/network.js:686
 #: www/js/modules/network.js:747
@@ -3325,7 +3321,7 @@ msgstr ""
 
 #: www/js/modules/dates.js:170
 #: www/js/modules/dates.js:238
-#: www/js/modules/weather.js:848
+#: www/js/modules/weather.js:858
 msgid "Sun"
 msgstr ""
 
@@ -3336,8 +3332,9 @@ msgid "Sunday"
 msgstr ""
 
 #: www/js/modules/programs.js:2119
-#: www/js/modules/weather.js:854
-#: www/js/modules/weather.js:872
+#: www/js/modules/weather.js:770
+#: www/js/modules/weather.js:864
+#: www/js/modules/weather.js:882
 msgid "Sunrise"
 msgstr ""
 
@@ -3347,8 +3344,9 @@ msgid "Sunrise to Sunset"
 msgstr ""
 
 #: www/js/modules/programs.js:2122
-#: www/js/modules/weather.js:855
-#: www/js/modules/weather.js:873
+#: www/js/modules/weather.js:771
+#: www/js/modules/weather.js:865
+#: www/js/modules/weather.js:883
 msgid "Sunset"
 msgstr ""
 
@@ -3606,15 +3604,15 @@ msgid ""
 "now."
 msgstr ""
 
-#: www/js/modules/dashboard.js:144
+#: www/js/modules/dashboard.js:145
 msgid "This station is a bundle member of"
 msgstr ""
 
-#: www/js/modules/dashboard.js:137
+#: www/js/modules/dashboard.js:138
 msgid "This station is active through a running Bundle Station."
 msgstr ""
 
-#: www/js/modules/dashboard.js:145
+#: www/js/modules/dashboard.js:146
 msgid "This station is no longer part of a Bundle Station."
 msgstr ""
 
@@ -3630,7 +3628,7 @@ msgstr ""
 
 #: www/js/modules/dates.js:171
 #: www/js/modules/dates.js:238
-#: www/js/modules/weather.js:848
+#: www/js/modules/weather.js:858
 msgid "Thu"
 msgstr ""
 
@@ -3697,7 +3695,7 @@ msgstr ""
 
 #: www/js/modules/dates.js:170
 #: www/js/modules/dates.js:238
-#: www/js/modules/weather.js:848
+#: www/js/modules/weather.js:858
 msgid "Tue"
 msgstr ""
 
@@ -3737,8 +3735,8 @@ msgid ""
 "review the controller before retrying."
 msgstr ""
 
-#: www/js/modules/dashboard.js:495
-#: www/js/modules/dashboard.js:513
+#: www/js/modules/dashboard.js:496
+#: www/js/modules/dashboard.js:514
 #: www/js/modules/import-export.js:961
 msgid "Unable to load Bundle Station configuration."
 msgstr ""
@@ -3748,8 +3746,8 @@ msgstr ""
 msgid "Unable to load program adjustments. Try again."
 msgstr ""
 
-#: www/js/modules/dashboard.js:659
-#: www/js/modules/dashboard.js:668
+#: www/js/modules/dashboard.js:660
+#: www/js/modules/dashboard.js:669
 #: www/js/modules/options.js:2224
 #: www/js/modules/options.js:2233
 #: www/js/modules/ui-dom.js:655
@@ -3761,7 +3759,7 @@ msgstr ""
 msgid "Unable to map an aggregate sensor during import. The restore was stopped."
 msgstr ""
 
-#: www/js/modules/dashboard.js:552
+#: www/js/modules/dashboard.js:553
 msgid "Unable to reach the remote station."
 msgstr ""
 
@@ -3842,11 +3840,11 @@ msgid "Unknown"
 msgstr ""
 
 #: www/js/modules/firmware.js:762
-#: www/js/modules/weather.js:1049
+#: www/js/modules/weather.js:1059
 msgid "Unrecognised"
 msgstr ""
 
-#: www/js/modules/weather.js:924
+#: www/js/modules/weather.js:934
 msgid "Unrecognised weather provider"
 msgstr ""
 
@@ -3908,10 +3906,10 @@ msgstr ""
 msgid "Use DHCP (restart required)"
 msgstr ""
 
-#: www/js/modules/dashboard.js:759
-#: www/js/modules/dashboard.js:765
-#: www/js/modules/dashboard.js:771
-#: www/js/modules/dashboard.js:777
+#: www/js/modules/dashboard.js:760
+#: www/js/modules/dashboard.js:766
+#: www/js/modules/dashboard.js:772
+#: www/js/modules/dashboard.js:778
 msgid "Use Master"
 msgstr ""
 
@@ -3978,7 +3976,7 @@ msgstr ""
 msgid "Uses the provider configured on the custom weather server."
 msgstr ""
 
-#: www/js/modules/weather.js:921
+#: www/js/modules/weather.js:931
 msgid "Using manual weather adjustment"
 msgstr ""
 
@@ -4019,7 +4017,7 @@ msgid ""
 "may result in the program not running at all."
 msgstr ""
 
-#: www/js/modules/dashboard.js:1732
+#: www/js/modules/dashboard.js:1733
 #: www/js/modules/dashboard.js:37
 #: www/js/modules/logs.js:401
 #: www/js/modules/logs.js:481
@@ -4104,7 +4102,7 @@ msgstr ""
 
 #: www/js/modules/dates.js:171
 #: www/js/modules/dates.js:238
-#: www/js/modules/weather.js:848
+#: www/js/modules/weather.js:858
 msgid "Wed"
 msgstr ""
 
@@ -4226,8 +4224,8 @@ msgstr ""
 msgid "ago"
 msgstr ""
 
-#: www/js/modules/dashboard.js:1465
-#: www/js/modules/dashboard.js:238
+#: www/js/modules/dashboard.js:1466
+#: www/js/modules/dashboard.js:239
 msgid "also active via Bundle Station"
 msgstr ""
 
@@ -4300,8 +4298,8 @@ msgstr ""
 msgid "disabled programs hidden. Tap 'Show Disabled' in the footer menu to view"
 msgstr ""
 
-#: www/js/modules/dashboard.js:1449
-#: www/js/modules/dashboard.js:230
+#: www/js/modules/dashboard.js:1450
+#: www/js/modules/dashboard.js:231
 #: www/js/modules/status.js:326
 msgid "for"
 msgstr ""
@@ -4396,9 +4394,9 @@ msgstr ""
 msgid "records"
 msgstr ""
 
-#: www/js/modules/dashboard.js:1453
-#: www/js/modules/dashboard.js:154
-#: www/js/modules/dashboard.js:235
+#: www/js/modules/dashboard.js:1454
+#: www/js/modules/dashboard.js:155
+#: www/js/modules/dashboard.js:236
 #: www/js/modules/status.js:136
 #: www/js/modules/status.js:178
 #: www/js/modules/status.js:196

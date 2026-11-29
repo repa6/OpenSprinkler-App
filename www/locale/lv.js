@@ -158,7 +158,7 @@
 		"Current": "Strāvas stiprums",
 		"Current Sensor Value": "Pašreizējā sensora vērtība",
 		"Current Value": "Pašreizējā vērtība",
-		"Current Weather": "Pašreizējie laikapstākļi",
+		"Current Weather": "",
 		"Custom Adjustment": "Pielāgota korekcija",
 		"Cycle and Soak": "Cikli un iesūkšanās pauzes",
 		"Cycle and Soak reported an error. Some stations may water without cycling. If this persists after restarting the controller, reset the cycle and soak settings.": "Ciklu un iesūkšanās paužu funkcija ziņoja par kļūdu. Daži laistītāji var laistīt bez cikliem. Ja tas turpinās pēc kontroliera pārstartēšanas, atiestatiet ciklu un iesūkšanās paužu iestatījumus.",

@@ -158,7 +158,7 @@
 		"Current": "Voolutugevus",
 		"Current Sensor Value": "Anduri praegune väärtus",
 		"Current Value": "Praegune väärtus",
-		"Current Weather": "Praegune ilm",
+		"Current Weather": "",
 		"Custom Adjustment": "Kohandatud korrigeerimine",
 		"Cycle and Soak": "Tsüklid ja imbumispausid",
 		"Cycle and Soak reported an error. Some stations may water without cycling. If this persists after restarting the controller, reset the cycle and soak settings.": "Tsüklid ja imbumispausid teatasid veast. Mõned tsoonid võivad kasta ilma tsükliteta. Kui see jätkub pärast kontrolleri taaskäivitamist, lähtestage tsüklite ja imbumispauside sätted.",

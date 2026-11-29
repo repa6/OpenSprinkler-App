@@ -46,7 +46,7 @@ before(() => {
 	write("www/index.html", "<body>Application</body>");
 	write("www/map.html", "<body>Map</body>");
 	write("www/locale/es.js", '{"messages":{}}');
-	write("res/ios-web/icons/icon.png", Buffer.from([255, 2, 1, 0]));
+	write("www/res/ios-web/icons/icon.png", Buffer.from([255, 2, 1, 0]));
 });
 
 after(() => {

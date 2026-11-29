@@ -158,7 +158,7 @@
 		"Current": "Straumur",
 		"Current Sensor Value": "Núverandi skynjaragildi",
 		"Current Value": "Núverandi gildi",
-		"Current Weather": "Núverandi veður",
+		"Current Weather": "",
 		"Custom Adjustment": "Sérsniðin leiðrétting",
 		"Cycle and Soak": "Lotur og ísig",
 		"Cycle and Soak reported an error. Some stations may water without cycling. If this persists after restarting the controller, reset the cycle and soak settings.": "Villa kom upp í lotum og ísigi. Sumar stöðvar kunna að vökva án lotuskiptingar. Ef vandinn helst eftir endurræsingu stýringar skaltu endurstilla lotur og ísig.",

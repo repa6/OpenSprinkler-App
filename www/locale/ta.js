@@ -158,7 +158,7 @@
 		"Current": "மின்னோட்டம்",
 		"Current Sensor Value": "தற்போதைய உணரி மதிப்பு",
 		"Current Value": "தற்போதைய மதிப்பு",
-		"Current Weather": "தற்போதைய வானிலை",
+		"Current Weather": "",
 		"Custom Adjustment": "தனிப்பயன் சரிசெய்தல்",
 		"Cycle and Soak": "சுழற்சி நீர்ப்பாசனமும் ஊறல் இடைவெளியும்",
 		"Cycle and Soak reported an error. Some stations may water without cycling. If this persists after restarting the controller, reset the cycle and soak settings.": "சுழற்சி நீர்ப்பாசனம் மற்றும் ஊறல் இடைவெளியில் பிழை ஏற்பட்டது. சில நிலையங்கள் சுழற்சிகளின்றி நீர்ப்பாசனம் செய்யலாம். கட்டுப்படுத்தியை மறுதொடக்கம் செய்த பின்னும் பிழை தொடர்ந்தால், சுழற்சி மற்றும் ஊறல் அமைப்புகளை மீட்டமைக்கவும்.",

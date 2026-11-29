@@ -158,7 +158,7 @@
 		"Current": "Stroom",
 		"Current Sensor Value": "Huidige sensorwaarde",
 		"Current Value": "Huidige waarde",
-		"Current Weather": "Huidig weer",
+		"Current Weather": "",
 		"Custom Adjustment": "Aangepaste correctie",
 		"Cycle and Soak": "Cyclus en inweken",
 		"Cycle and Soak reported an error. Some stations may water without cycling. If this persists after restarting the controller, reset the cycle and soak settings.": "Cyclus en inweken heeft een fout gemeld. Sommige stations kunnen zonder cycli besproeien. Als dit na een herstart van de controller aanhoudt, zet u de instellingen voor cyclus en inweken terug.",

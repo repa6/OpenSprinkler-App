@@ -158,7 +158,7 @@
 		"Current": "זרם",
 		"Current Sensor Value": "ערך החיישן הנוכחי",
 		"Current Value": "הערך הנוכחי",
-		"Current Weather": "מזג האוויר הנוכחי",
+		"Current Weather": "",
 		"Custom Adjustment": "התאמה אישית",
 		"Cycle and Soak": "מחזורי השקיה והשהיה לספיגה",
 		"Cycle and Soak reported an error. Some stations may water without cycling. If this persists after restarting the controller, reset the cycle and soak settings.": "דווחה שגיאה במחזורי השקיה והשהיה לספיגה. ייתכן שתחנות מסוימות ישקו ללא חלוקה למחזורי השקיה. אם הבעיה נמשכת לאחר הפעלה מחדש של הבקר, אפסו את הגדרות מחזורי ההשקיה וההשהיה לספיגה.",
